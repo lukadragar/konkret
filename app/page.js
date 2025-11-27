@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    "Koren Law | Pravne storitve, detektivske storitve, skladnost in projekti",
+    "Konkret | Pravne storitve, detektivske storitve, skladnost in projekti",
   description: "Strokovne pravne storitve in projektno vodenje za podjetja.",
 };
 
@@ -11,10 +11,10 @@ export default function Home() {
       <section className="w-full bg-white py-16 px-6 text-center shadow-sm">
         <h1 className="text-4xl font-bold text-red-600 mb-4">O nas</h1>
         <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-          Podjetje Koren Law nudi pravno podporo podjetjem, detektivske
-          storitve, projektno vodenje ter storitve skladnosti. Lastnik podjetja
-          je strokovnjak z dolgoletnimi izkušnjami v pravnih postopkih, nadzorih
-          in projektnih okoljih.
+          Podjetje Konkret nudi pravno podporo podjetjem, detektivske storitve,
+          projektno vodenje ter storitve skladnosti. Lastnik podjetja je
+          strokovnjak z dolgoletnimi izkušnjami v pravnih postopkih, nadzorih in
+          projektnih okoljih.
         </p>
       </section>
 

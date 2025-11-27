@@ -2,7 +2,7 @@ import "./globals.css";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Koren Law",
+  title: "Konkret",
   description: "Pravne storitve, detektivske storitve, skladnost in projekti",
 };
 
@@ -18,12 +18,10 @@ export default function RootLayout({ children }) {
               <div className="flex items-center space-x-3 cursor-pointer">
                 <img
                   src="/logo.png"
-                  alt="Koren Law Logo"
+                  alt="Konkret Logo"
                   className="h-12 w-auto object-contain"
                 />
-                <span className="text-2xl font-bold text-red-600">
-                  Koren Law
-                </span>
+                <span className="text-2xl font-bold text-red-600">Konkret</span>
               </div>
             </Link>
 
@@ -95,7 +93,7 @@ export default function RootLayout({ children }) {
 
           {/* Bottom bar */}
           <div className="text-gray-500 text-sm mt-10">
-            © 2025 Koren Law • Vse pravice pridržane.
+            © 2025 Konkret • Vse pravice pridržane.
           </div>
         </footer>
       </body>

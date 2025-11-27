@@ -8,7 +8,7 @@ export default function Header() {
   return (
     <header className="bg-white shadow-md sticky top-0 z-50">
       <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-        <div className="text-2xl font-bold text-red-600">Koren Law</div>
+        <div className="text-2xl font-bold text-red-600">Konkret</div>
 
         {/* DESKTOP MENU */}
         <nav className="hidden md:flex space-x-6 font-medium">

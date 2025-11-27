@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Storitve | Koren Law",
+  title: "Storitve | Konkret",
   description:
     "Pravne storitve, detektivske storitve, projekti in skladnost podjetij.",
 };
