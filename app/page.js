@@ -18,56 +18,71 @@ export default function Home() {
         </p>
       </section>
 
-      {/* Kartice storitev */}
-      <section className="py-16 px-6 max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-        <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
-          <h2 className="text-xl font-bold mb-2">Pravna podpora</h2>
-          <p className="text-gray-600 mb-4">
-            Strokovna pravna pomoč za podjetja.
-          </p>
-          <a
-            href="/storitve/pravna-podpora"
-            className="text-red-600 font-semibold hover:underline"
-          >
-            Preberi več →
-          </a>
-        </div>
+      {/* Kartice storitev + ozadje */}
 
-        <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
-          <h2 className="text-xl font-bold mb-2">Detektivske storitve</h2>
-          <p className="text-gray-600 mb-4">
-            Zanesljive in diskretne storitve.
-          </p>
-          <a
-            href="/storitve/detektivske-storitve"
-            className="text-red-600 font-semibold hover:underline"
-          >
-            Preberi več →
-          </a>
-        </div>
+      <section
+        className="relative py-24 px-6 min-h-[500px] bg-cover bg-center"
+        style={{ backgroundImage: "url('/homepage-background.png')" }}
+      >
+        {/* Temni overlay */}
+        <div className="absolute inset-0 bg-black/40"></div>
 
-        <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
-          <h2 className="text-xl font-bold mb-2">Vodenje projektov</h2>
-          <p className="text-gray-600 mb-4">Projektno vodenje za podjetja.</p>
-          <a
-            href="/storitve/vodenje-projektov"
-            className="text-red-600 font-semibold hover:underline"
-          >
-            Preberi več →
-          </a>
-        </div>
+        {/* Naslov sekcije */}
+        <h2 className="relative text-3xl font-bold text-white text-center mb-10 fade-in">
+          Naše storitve
+        </h2>
 
-        <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
-          <h2 className="text-xl font-bold mb-2">Skladnost podjetij</h2>
-          <p className="text-gray-600 mb-4">
-            Podpora pri skladnosti in regulativi.
-          </p>
-          <a
-            href="/storitve/storitve-skladnosti"
-            className="text-red-600 font-semibold hover:underline"
-          >
-            Preberi več →
-          </a>
+        {/* Kartice */}
+        <div className="relative max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-8 fade-in">
+          <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+            <h3 className="text-xl font-bold mb-2">Pravna podpora</h3>
+            <p className="text-gray-600 mb-4">
+              Strokovna pravna pomoč za podjetja.
+            </p>
+            <a
+              href="/storitve/pravna-podpora"
+              className="text-red-600 font-semibold hover:underline"
+            >
+              Preberi več →
+            </a>
+          </div>
+
+          <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+            <h3 className="text-xl font-bold mb-2">Detektivske storitve</h3>
+            <p className="text-gray-600 mb-4">
+              Zanesljive in diskretne storitve.
+            </p>
+            <a
+              href="/storitve/detektivske-storitve"
+              className="text-red-600 font-semibold hover:underline"
+            >
+              Preberi več →
+            </a>
+          </div>
+
+          <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+            <h3 className="text-xl font-bold mb-2">Vodenje projektov</h3>
+            <p className="text-gray-600 mb-4">Projektno vodenje za podjetja.</p>
+            <a
+              href="/storitve/vodenje-projektov"
+              className="text-red-600 font-semibold hover:underline"
+            >
+              Preberi več →
+            </a>
+          </div>
+
+          <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+            <h3 className="text-xl font-bold mb-2">Skladnost podjetij</h3>
+            <p className="text-gray-600 mb-4">
+              Podpora pri skladnosti in regulativi.
+            </p>
+            <a
+              href="/storitve/storitve-skladnosti"
+              className="text-red-600 font-semibold hover:underline"
+            >
+              Preberi več →
+            </a>
+          </div>
         </div>
       </section>
 
